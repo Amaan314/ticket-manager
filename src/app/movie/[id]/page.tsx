@@ -99,6 +99,7 @@ export default function MovieDetailPage() {
                   alt={movie.title}
                   fill
                   priority
+                  sizes="100vw"
                   className="object-cover"
                 />
               ) : (
@@ -119,6 +120,7 @@ export default function MovieDetailPage() {
                     src={getImageUrl(movie.poster_path)}
                     alt={movie.title}
                     fill
+                    sizes="224px"
                     className="object-cover"
                   />
                 </div>
@@ -228,6 +230,7 @@ export default function MovieDetailPage() {
                           src={getImageUrl(member.profile_path, 'w200')}
                           alt={member.name}
                           fill
+                          sizes="64px"
                           className="object-cover"
                         />
                       </div>

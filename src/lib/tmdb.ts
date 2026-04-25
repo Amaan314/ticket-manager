@@ -1,5 +1,5 @@
 const BASE_URL = 'https://api.themoviedb.org/3';
-const ACCESS_TOKEN = 'eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiIyYTJlZGI3YWEzZjE3NTdkZTFkYjQ1NjdmOGU4YWQyMiIsIm5iZiI6MTc3NzA3MjQ4OS4yOTUsInN1YiI6IjY5ZWJmOTY5NGU3NzgwYTI2YWQ0ODQ0NyIsInNjb3BlcyI6WyJhcGlfcmVhZCJdLCJ2ZXJzaW9uIjoxfQ.5I6imde9OVuQ-xSQvzo33tMJy9AWCbhkFrFWvzbeEts';
+const ACCESS_TOKEN = process.env.NEXT_PUBLIC_TMDB_ACCESS_TOKEN || '';
 export const IMAGE_BASE_URL = 'https://image.tmdb.org/t/p/w500';
 export const BACKDROP_BASE_URL = 'https://image.tmdb.org/t/p/original';
 

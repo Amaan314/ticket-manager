@@ -197,6 +197,7 @@ export default function BookingPage() {
                   src={getImageUrl(movie.poster_path, 'w200')}
                   alt={movie.title}
                   fill
+                  sizes="64px"
                   className="object-cover"
                 />
               </div>

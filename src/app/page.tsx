@@ -70,7 +70,7 @@ export default function HomePage() {
 
       {/* Hero Section */}
       {heroMovie && (
-        <section className="relative h-[70vh] min-h-[500px] overflow-hidden">
+        <section className="relative h-screen min-h-[600px] overflow-hidden">
           {/* Backdrop Image */}
           <div className="absolute inset-0">
             <Image
@@ -78,6 +78,7 @@ export default function HomePage() {
               alt={heroMovie.title}
               fill
               priority
+              sizes="100vw"
               className="object-cover"
             />
             {/* Gradient Overlays */}

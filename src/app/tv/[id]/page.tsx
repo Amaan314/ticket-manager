@@ -82,6 +82,7 @@ export default function TVDetailPage() {
                   alt={show.name}
                   fill
                   priority
+                  sizes="100vw"
                   className="object-cover"
                 />
               ) : (
@@ -102,6 +103,7 @@ export default function TVDetailPage() {
                     src={getImageUrl(show.poster_path)}
                     alt={show.name}
                     fill
+                    sizes="224px"
                     className="object-cover"
                   />
                 </div>
